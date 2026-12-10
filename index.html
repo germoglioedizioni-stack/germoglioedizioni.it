@@ -275,7 +275,7 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 @media (max-width:1100px){.how4{grid-template-columns:repeat(2,minmax(0,1fr))}.slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:1000px){.hero-side{grid-column:1 / -1}.aut-head,.faq{grid-template-columns:minmax(0,1fr)}.aut-head > div,.aut-head > p,.faq > div:first-child,.faq .qa{grid-column:1 / -1}}
 @media (max-width:640px){.how4{grid-template-columns:minmax(0,1fr)}.slots{grid-template-columns:repeat(2,minmax(0,1fr))}.slot{min-height:160px}}
-.home-top{padding-top:clamp(40px,6vw,88px)}
+.block.home-top{padding-top:clamp(24px,3.6vw,56px)}
 .home-top .statement{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.1;max-width:24ch}
 
 /* Pulsanti delle porte, personalizzati per divisione */
@@ -329,6 +329,21 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 .nav a.ag i{font-family:'Cormorant Garamond',Garamond,serif;font-size:20px;font-weight:600;line-height:20px}
 .nav a.st[aria-current="page"]{background:#A45F48;color:#FBF8F1}
 .nav a.ag[aria-current="page"]{background:#344d6c;color:#F4EFE4}
+
+/* Rimando a Libri e autori */
+.hb{padding-top:0}
+.hb-card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--paper-hi);border:1px solid rgba(31,38,32,.08);border-radius:32px;padding:clamp(28px,4vw,56px);text-decoration:none;color:var(--ink);transition:border-color .3s}
+.hb-card:hover{border-color:var(--green)}
+.hb-txt{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
+.hb-txt .h2{font-size:clamp(2rem,3.6vw,3rem)}
+.hb-txt p:not(.eye){margin:0;color:var(--ink-2);font-size:1.0625rem;line-height:1.6;max-width:44ch}
+.hb-covers{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,16px);align-items:end}
+.hb-covers li{transition:transform .5s var(--ease)}
+.hb-covers li:nth-child(even){transform:translateY(-14px)}
+.hb-card:hover .hb-covers li{transform:translateY(-6px)}
+.hb-card:hover .hb-covers li:nth-child(even){transform:translateY(-20px)}
+.hb-covers img{display:block;width:100%;height:auto !important;max-height:none;aspect-ratio:2/3;object-fit:cover;border-radius:4px 8px 8px 4px;box-shadow:0 14px 26px -16px rgba(31,38,32,.55)}
+@media (max-width:900px){.hb-card{grid-template-columns:minmax(0,1fr)}.hb-covers{order:-1}}
 </style>
 <script src="assets/germoglio.js" defer></script>
 </head>
@@ -406,6 +421,20 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 </div>
 </section>
 
+
+<section class="block hb" aria-labelledby="hb-h">
+<div class="wrap">
+<a class="hb-card" href="libri.html">
+<div class="hb-txt">
+<p class="eye">Libri e autori</p>
+<h2 id="hb-h" class="h2">Le storie che abbiamo fatto germogliare.</h2>
+<p>Romanzi, poesia e progetti editoriali nati insieme ai loro autori. Scopri i libri e le persone che li hanno scritti.</p>
+<span class="btn dark">Scopri libri e autori <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+</div>
+<ul class="hb-covers" aria-hidden="true"><li><img src="assets/img/copertina-ci-siamo-mancati-anche-da-vicino.jpg" alt="Copertina di Ci siamo mancati anche da vicino" loading="lazy" width="800" height="1170"></li><li><img src="assets/img/copertina-pensieri-nel-caffe.jpg" alt="Copertina di Pensieri nel caffè" loading="lazy" width="800" height="1170"></li><li><img src="assets/img/copertina-versi-di-bambini.jpg" alt="Copertina di Versi di bambini" loading="lazy" width="800" height="1170"></li><li><img src="assets/img/copertina-la-fine-delle-anime.jpg" alt="Copertina di La fine delle anime" loading="lazy" width="800" height="1170"></li><li><img src="assets/img/copertina-occhi-di-tigre.jpg" alt="Copertina di Occhi di tigre" loading="lazy" width="800" height="1170"></li></ul>
+</a>
+</div>
+</section>
 
 <section class="block" aria-labelledby="chiusura">
 <div class="wrap close">
