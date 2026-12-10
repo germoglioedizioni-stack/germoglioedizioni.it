@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Germoglio Studio — Diamo forma al tuo libro</title>
+<meta name="description" content="Germoglio Studio: editing, correzione di bozze, impaginazione, copertine, eBook, consulenza editoriale e formazione.">
+<link rel="canonical" href="https://germoglioedizioni.it/studio.html">
+<link rel="icon" type="image/svg+xml" href="assets/img/pittogramma-verde.svg">
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{--paper:#F4EFE4;--paper-hi:#FBF8F1;--sage:#CBD5C0;--sage-lo:#E3E8DA;--blue-lo:#F2E4DD;--ink:#1F2620;--ink-2:#5B6458;--rule:#D6CFBF;--green:#367039;--blue:#A45F48;--plum:#344d6c;--studio:'Cormorant Garamond',Garamond,serif;--ease:cubic-bezier(.16,1,.3,1)}
+body{margin:0;background:#F4EFE4;color:#1F2620;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+::selection{background:#A45F48;color:#F4EFE4}
+a{color:#1F2620;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover{color:#A45F48}
+:focus-visible{outline:2px solid #A45F48;outline-offset:3px;border-radius:6px}
+input,select,textarea,button{font:inherit;color:inherit}
+.page{overflow-x:clip;min-height:100vh;background:var(--paper)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,4vw,56px);box-sizing:border-box}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-block:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--blue);min-height:44px}
+.brand img{width:30px;height:auto;display:block}
+.brand .wm{display:inline-flex;align-items:baseline;gap:7px;line-height:1}
+.brand b{font-weight:700;letter-spacing:.14em;font-size:14px}
+.brand i{font-family:var(--studio);font-style:italic;font-weight:600;letter-spacing:.16em;font-size:17px;line-height:1}
+.nav{display:flex;gap:2px;flex-wrap:wrap;align-items:baseline;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;display:inline-block;line-height:20px;padding:12px 14px;border-radius:999px;transition:background .25s var(--ease)}
+.nav a:hover{background:var(--blue-lo);color:var(--ink)}
+.nav a.ed{color:var(--green)}
+.nav a.st{color:var(--blue)}
+.nav a.ag{color:var(--plum)}
+.nav a.st i,.nav a.ag i{font-family:var(--studio);font-size:20px;font-weight:600;line-height:20px}
+.nav a[aria-current="page"]{background:var(--blue);color:var(--paper)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1.5px solid transparent;box-sizing:border-box;cursor:pointer;background:none;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn.blue{background:var(--blue);color:var(--paper)}
+.btn.blue:hover{background:var(--ink);color:var(--paper)}
+.btn.ghost{border-color:var(--ink);color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.hero{padding:clamp(32px,5vw,72px) 0 0}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);align-items:stretch}
+.hero .copy{grid-column:1 / span 7;display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:clamp(8px,2vw,24px) clamp(0px,2vw,24px) clamp(8px,2vw,24px) 0}
+.hero h1{font-family:var(--studio);font-weight:500;font-size:clamp(3.25rem,8vw,6.5rem);line-height:.9;letter-spacing:-.015em;margin:0}
+.hero h1 span{display:block;font-style:italic;color:var(--blue)}
+.hero .lede{font-size:clamp(1.125rem,1.5vw,1.3125rem);line-height:1.55;color:var(--ink-2);margin:0;max-width:46ch}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.own{grid-column:8 / span 5;position:relative;overflow:hidden;isolation:isolate;border-radius:20px;background:var(--blue);color:var(--paper);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:flex-end;gap:16px;min-height:clamp(360px,36vw,480px);box-sizing:border-box}
+.own img{position:absolute;top:-12%;right:-14%;width:72%;opacity:.14;z-index:-1}
+.own strong{font-family:var(--studio);font-weight:500;font-style:italic;font-size:clamp(1.75rem,2.8vw,2.5rem);line-height:1.05}
+.own p{font-size:1.0625rem;line-height:1.55;margin:0;color:#FBF8F1;max-width:36ch}
+section.block{padding:clamp(96px,11vw,160px) 0}
+.h2{font-family:var(--studio);font-weight:500;font-size:clamp(2.6rem,5vw,4.25rem);line-height:.95;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.sub{font-size:1.125rem;line-height:1.6;color:var(--ink-2);max-width:56ch;margin:16px 0 0}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,48px)}
+.aud{background:var(--paper-hi);border-radius:20px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:10px}
+.aud svg{width:30px;height:30px;color:var(--blue)}
+.aud h3{font-family:var(--studio);font-weight:600;font-size:clamp(1.75rem,2.4vw,2.125rem);line-height:1;margin:6px 0 0;color:var(--blue)}
+.aud p{font-size:15.5px;line-height:1.6;margin:0;color:var(--ink-2)}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,48px);list-style:none;padding:0}
+.card{border:1.5px solid var(--rule);border-radius:20px;padding:clamp(20px,2.4vw,28px);background:var(--paper-hi);display:flex;flex-direction:column;gap:12px;transition:border-color .25s var(--ease),transform .35s var(--ease)}
+.card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.card .num{font-weight:700;font-size:14px;color:var(--blue);font-variant-numeric:tabular-nums}
+.card h3{font-family:var(--studio);font-weight:600;font-size:clamp(1.6rem,2.1vw,1.875rem);line-height:1.02;margin:0}
+.card p{font-size:15.5px;line-height:1.6;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1px solid var(--rule);border-radius:999px;padding:4px 10px;font-size:12.5px;color:var(--ink-2);background:var(--paper)}
+.card .btn{margin-top:auto;align-self:flex-start}
+.price-note{display:flex;gap:10px;align-items:center;font-size:14.5px;color:var(--ink-2);margin:20px 0 0}
+.price-note svg{width:18px;height:18px;flex:none}
+.steps{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,#A45F48,#F2E4DD)}
+.steps li{position:relative;display:flex;flex-direction:column;gap:12px}
+.steps .dot{width:56px;height:56px;border-radius:999px;background:var(--paper);border:2px solid var(--blue);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:var(--blue);margin-bottom:12px}
+.steps li:last-child .dot{background:var(--blue);color:var(--paper)}
+.steps h3{font-weight:650;font-size:clamp(1.2rem,1.7vw,1.45rem);letter-spacing:-.02em;line-height:1.15;margin:0}
+.steps p{font-size:15.5px;line-height:1.6;margin:0;color:var(--ink-2)}
+.clear{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(32px,4vw,48px)}
+.div{border-radius:20px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:8px}
+.div.ed{background:#E3E8DA}.div.st{background:var(--blue);color:var(--paper)}.div.ag{background:#DFE4E8}
+.div b{font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.div.ed b{color:var(--green)}.div.ag b{color:var(--plum)}
+.div h3{font-family:var(--studio);font-weight:600;font-size:clamp(1.6rem,2.2vw,2rem);line-height:1.02;margin:0}
+.div p{font-size:15px;line-height:1.55;margin:0}
+.div.st p{color:#FBF8F1}
+.div a{font-weight:600;margin-top:auto;padding-top:6px}
+.div.st a{color:var(--paper)}
+.form-panel{border-radius:28px;background:var(--paper-hi);padding:clamp(28px,5vw,72px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 32px}
+.form-panel .intro{grid-column:1 / span 4}
+.form-panel form,.form-panel .done{grid-column:6 / span 7}
+.intro .pn{margin-top:24px;border-radius:14px;padding:14px 16px;background:var(--blue-lo);font-size:14.5px;line-height:1.5}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f{display:flex;flex-direction:column;gap:8px}
+.f.full{grid-column:1 / -1}
+.f label,.f legend{font-size:14px;font-weight:600;padding:0}
+.f input,.f select,.f textarea{background:var(--paper);border:1px solid #A9B0A4;border-radius:12px;padding:12px 16px;min-height:50px;box-sizing:border-box;font-size:16px;width:100%}
+.f textarea{min-height:150px;resize:vertical;line-height:1.5}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid #A45F48;outline-offset:0;border-color:#A45F48}
+.f.bad input,.f.bad select,.f.bad textarea{border-color:#9B2C2C}
+fieldset.f{border:0;margin:0;padding:0;min-width:0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ck{display:flex;gap:12px;align-items:center;min-height:52px;padding:10px 16px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);font-size:14.5px;line-height:1.3;cursor:pointer}
+.f .ck input{width:20px;height:20px;min-height:0;padding:0;border:0;border-radius:4px;accent-color:#A45F48;margin:0;flex:none}
+.ck.on{border-color:var(--blue);background:var(--blue-lo)}
+.err{font-size:13.5px;color:#9B2C2C}
+.hint{font-size:13.5px;color:var(--ink-2)}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.priv{grid-column:1 / -1;display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5}
+.priv input{width:20px;height:20px;accent-color:#A45F48;margin:2px 0 0;flex:none}
+.submit{grid-column:1 / -1;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.done{background:var(--blue);color:var(--paper);border-radius:20px;padding:clamp(28px,4vw,48px);align-self:start}
+.done h3{font-family:var(--studio);font-weight:500;font-size:clamp(2.25rem,3.6vw,3rem);margin:0 0 12px;line-height:1}
+.done p{font-size:17px;line-height:1.6;margin:0 0 20px}
+.done .btn{border-color:var(--paper);color:var(--paper)}
+.foot-site{background:var(--ink);color:var(--paper);padding:clamp(56px,7vw,96px) 0 28px;margin-top:clamp(64px,8vw,112px)}
+.foot-site a{color:var(--paper)}
+.foot-site a:hover{color:var(--sage)}
+.foot-site .brand{color:var(--paper)}
+.fgrid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1.3fr;gap:32px}
+.fgrid h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 14px;font-weight:600;color:var(--sage)}
+.fgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:2px;font-size:15px}
+.fgrid ul a{text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.fgrid p{font-size:15px;line-height:1.6;margin:0;color:#C9CEC6}
+.wordmark{font-weight:800;font-size:clamp(4rem,15.5vw,14rem);line-height:.8;letter-spacing:-.05em;margin:clamp(56px,7vw,96px) 0 0;color:#2E372F;font-variation-settings:'opsz' 96;user-select:none;white-space:nowrap}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:20px;border-top:1px solid #39443A;font-size:13px;color:#C9CEC6}
+@media (max-width:1000px){
+.hero-grid,.form-panel{grid-template-columns:minmax(0,1fr);column-gap:0}
+.hero .copy,.own,.form-panel .intro,.form-panel form,.form-panel .done{grid-column:1 / -1}
+.own{min-height:280px}
+.svc{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr 1fr;row-gap:32px}
+.steps::before{display:none}
+.fgrid{grid-template-columns:1fr 1fr 1fr}
+}
+@media (max-width:760px){
+.who,.clear,.svc{grid-template-columns:1fr}
+form,.checks{grid-template-columns:1fr}
+.fgrid{grid-template-columns:1fr 1fr}
+.nav .hide-m{display:none}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr}.wordmark{font-size:22vw}}
+
+.brand i.script{font-family:'Style Script',cursive;font-style:normal;font-weight:400;letter-spacing:.01em;font-size:24px}
+.fgrid{grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1.3fr}
+@media (max-width:1100px){.fgrid{grid-template-columns:1fr 1fr 1fr}}
+@media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.fgrid{grid-template-columns:1fr}}
+/* Studio = terracotta + Style Script · Agency = blu + Cormorant */
+.nav a.st{color:#A45F48}
+.nav a.ag{color:#344d6c}
+.nav a.st i{font-family:'Style Script',cursive;font-style:normal;font-weight:400;font-size:24px;line-height:20px;letter-spacing:.01em}
+.nav a.ag i{font-family:'Cormorant Garamond',Garamond,serif;font-size:20px;font-weight:600;line-height:20px}
+.nav a.st[aria-current="page"]{background:#A45F48;color:#FBF8F1}
+.nav a.ag[aria-current="page"]{background:#344d6c;color:#F4EFE4}
+.done .mailfb{font-size:14px;opacity:.8}
+</style>
+<script src="assets/germoglio.js" defer></script>
+</head>
+<body>
+<x-dc></x-dc>
+<template id="dc-tpl">
+<div class="page">
+
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/studio-pittogramma.png" alt=""><span class="wm"><b>GERMOGLIO</b><i class="script">Studio</i></span></a>
+<nav class="nav" aria-label="Principale">
+<a class="hide-m" href="index.html">Home</a>
+<a class="ed" href="edizioni.html">Edizioni</a>
+<a class="st" href="studio.html" aria-current="page"><i>Studio</i></a>
+<a class="ag" href="agency.html"><i>Agency</i></a>
+<a href="libri.html">Libri e autori</a>
+<a href="partner.html">Partner</a>
+<a href="#preventivo">Contatti</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="copy">
+<h1>Diamo forma <span>al tuo libro.</span></h1>
+<div style="display: flex; flex-direction: column; gap: 28px;">
+<p class="lede">Servizi editoriali, consulenza e formazione per case editrici, autori indipendenti e aspiranti self-publisher: dall'editing alla copertina, fino ai file pronti per la stampa.</p>
+<div class="acts">
+<a class="btn blue" href="#preventivo">Richiedi un preventivo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn ghost" href="#servizi">Scopri i servizi</a>
+</div>
+</div>
+</div>
+<aside class="own" aria-label="Il tuo libro resta tuo">
+<img src="assets/img/studio-pittogramma-chiaro.png" alt="">
+<strong>Il libro resta tuo.</strong>
+<p>Germoglio Studio non pubblica i libri con il marchio Germoglio Edizioni: realizziamo il tuo progetto, che mantiene il tuo marchio o la tua identità editoriale.</p>
+</aside>
+</div>
+</section>
+
+<section class="block" aria-labelledby="who-h">
+<div class="wrap">
+<h2 id="who-h" class="h2">Per chi lavoriamo</h2>
+<p class="sub">Tre punti di partenza diversi, la stessa cura artigianale per ogni pagina.</p>
+<div class="who">
+<div class="aud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20V6l8-3 8 3v14"></path><path d="M9 20v-6h6v6M4 20h16"></path></svg><h3>Case editrici</h3><p>Esternalizzi impaginazione, copertine e preparazione dei file, mantenendo il tuo marchio e i tuoi standard editoriali.</p></div>
+<div class="aud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"></path><path d="M9 9h6M9 13h4"></path></svg><h3>Autori indipendenti</h3><p>Servizi professionali per realizzare e pubblicare il tuo libro in autonomia, con la cura di un lavoro editoriale.</p></div>
+<div class="aud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V10M12 10c0-3 2-6 6-6 0 4-3 6-6 6zM12 13c0-2.5-1.7-4.5-5-4.5 0 3 2.3 4.5 5 4.5z"></path></svg><h3>Aspiranti autori e self-publisher</h3><p>Impari a gestire il processo di pubblicazione passo dopo passo, con formazione e consulenza.</p></div>
+</div>
+</div>
+</section>
+
+<section id="servizi" aria-labelledby="svc-h">
+<div class="wrap">
+<h2 id="svc-h" class="h2">I servizi</h2>
+<p class="sub">Puoi richiederne uno solo o combinarli: ti prepariamo un preventivo su misura per il tuo progetto.</p>
+<ul class="svc">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="8">
+<li class="card">
+<span class="num">{{s.num}}</span>
+<h3>{{s.name}}</h3>
+<p>{{s.desc}}</p>
+<div class="tags"><sc-for list="{{s.aud}}" as="t" hint-placeholder-count="2"><span>{{t}}</span></sc-for></div>
+<a class="btn ghost sm" href="#preventivo" onClick="{{s.ask}}">Richiedi un preventivo</a>
+</li>
+</sc-for>
+</ul>
+<p class="price-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v6M12 7.5v.5"></path></svg>Ogni libro è diverso: tempi e costi dipendono da formato, lunghezza e lavorazioni richieste, per questo lavoriamo su preventivo.</p>
+</div>
+</section>
+
+<section class="block" aria-labelledby="come-h">
+<div class="wrap">
+<h2 id="come-h" class="h2">Come lavoriamo</h2>
+<ol class="steps">
+<li><span class="dot">01</span><h3>Ci racconti di cosa hai bisogno</h3><p>Un manoscritto da rivedere, un libro da impaginare, una copertina o un dubbio su come pubblicare: compili il modulo e ci racconti il progetto.</p></li>
+<li><span class="dot">02</span><h3>Ti consigliamo la strada giusta</h3><p>Valutiamo il progetto e ti proponiamo i servizi più adatti, con tempi e costi su misura, senza impegno. A volte basta una consulenza, a volte serve un percorso completo.</p></li>
+<li><span class="dot">03</span><h3>Lavoriamo insieme</h3><p>Editing, correzione, impaginazione, copertina o consulenza: ti coinvolgiamo in ogni fase con bozze, revisioni e incontri concordati.</p></li>
+<li><span class="dot">04</span><h3>Raggiungi il tuo obiettivo</h3><p>Un testo più forte, file pronti per la stampa e gli store, oppure le competenze per pubblicare in autonomia.</p></li>
+</ol>
+</div>
+</section>
+
+<section aria-labelledby="clear-h">
+<div class="wrap">
+<h2 id="clear-h" class="h2">Un ecosistema, tre strade</h2>
+<p class="sub">Studio realizza il libro, ma non lo pubblica con il marchio Edizioni. Nessun servizio di Studio o Agency è necessario per essere pubblicati da Germoglio Edizioni.</p>
+<div class="clear">
+<div class="div ed"><b>Edizioni</b><h3>Pubblica</h3><p>Seleziona i manoscritti in cui crede e li pubblica con il marchio Germoglio Edizioni, investendo davvero in ogni libro.</p><a href="edizioni.html">Scopri Germoglio Edizioni</a></div>
+<div class="div st"><b>Studio</b><h3>Realizza</h3><p>Servizi editoriali e formazione per chi pubblica con il proprio marchio o in autonomia.</p><a href="#servizi">Sei qui</a></div>
+<div class="div ag"><b>Agency</b><h3>Promuove</h3><p>Comunicazione e marketing editoriale per far crescere gli autori e i loro libri.</p><a href="agency.html">Scopri Germoglio Agency</a></div>
+</div>
+</div>
+</section>
+
+<section class="block" id="preventivo" aria-labelledby="req-h">
+<div class="wrap">
+<div class="form-panel">
+<div class="intro">
+<h2 id="req-h" class="h2">Richiedi un preventivo</h2>
+<p class="sub">Raccontaci il tuo progetto: ti rispondiamo con una proposta su misura.</p>
+<p class="pn">Hai un codice Partner? Indicalo nella richiesta: sul primo ordine di un nuovo progetto hai il 10% di sconto.</p>
+</div>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{submit}}" novalidate="">
+<div class="{{c.profilo}}"><label for="s-prof">Chi sei</label>
+<select id="s-prof" value="{{form.profilo}}" onChange="{{on.profilo}}">
+<option value="">Scegli…</option>
+<option value="Casa editrice">Una casa editrice</option>
+<option value="Autore indipendente">Un autore indipendente</option>
+<option value="Aspirante autore o self-publisher">Un aspirante autore o self-publisher</option>
+</select>
+<sc-if value="{{errs.profilo}}" hint-placeholder-val="{{false}}"><span class="err">Scegli l'opzione più vicina a te.</span></sc-if></div>
+<div class="{{c.nome}}"><label for="s-nome">Nome e cognome</label><input id="s-nome" type="text" autocomplete="name" value="{{form.nome}}" onChange="{{on.nome}}"><sc-if value="{{errs.nome}}" hint-placeholder-val="{{false}}"><span class="err">Scrivi il tuo nome.</span></sc-if></div>
+<div class="{{c.email}}"><label for="s-email">Email</label><input id="s-email" type="email" autocomplete="email" value="{{form.email}}" onChange="{{on.email}}"><sc-if value="{{errs.email}}" hint-placeholder-val="{{false}}"><span class="err">Serve un indirizzo email valido.</span></sc-if></div>
+<div class="f"><label for="s-code">Codice Partner (facoltativo)</label><input id="s-code" type="text" autocomplete="off" placeholder="Es. ROSSI10" value="{{form.codice}}" onChange="{{on.codice}}"></div>
+<fieldset class="{{c.servizi}}"><legend>Servizi che ti interessano</legend>
+<div class="checks">
+<sc-for list="{{checks}}" as="k" hint-placeholder-count="8"><label class="{{k.cls}}"><input type="checkbox" checked="{{k.on}}" onChange="{{k.toggle}}">{{k.name}}</label></sc-for>
+</div>
+<sc-if value="{{errs.servizi}}" hint-placeholder-val="{{false}}"><span class="err">Scegli almeno un servizio.</span></sc-if></fieldset>
+<div class="{{c.progetto}}"><label for="s-prog">Il tuo progetto</label><textarea id="s-prog" value="{{form.progetto}}" onChange="{{on.progetto}}" placeholder="Genere, numero di pagine, formato, tempi, eventuale marchio editoriale…"></textarea><sc-if value="{{errs.progetto}}" hint-placeholder-val="{{false}}"><span class="err">Aggiungi qualche riga sul progetto.</span></sc-if></div>
+<div class="hp" aria-hidden="true"><label for="s-hp">Lascia vuoto questo campo</label><input id="s-hp" type="text" tabindex="-1" autocomplete="off" value="{{form.hp}}" onChange="{{on.hp}}"></div>
+<div class="priv"><input id="s-priv" type="checkbox" checked="{{form.privacy}}" onChange="{{onPrivacy}}"><label for="s-priv">Ho letto l’<a href="privacy.html" target="_blank">informativa privacy</a> sul trattamento dei miei dati per ricevere il preventivo.</label></div>
+<sc-if value="{{errs.privacy}}" hint-placeholder-val="{{false}}"><span class="err" style="grid-column: 1 / -1; margin-top: -10px;">Conferma di aver letto l’informativa privacy.</span></sc-if>
+<div class="submit"><button class="btn blue" type="submit">Richiedi il preventivo</button><span class="hint">Il codice Partner è facoltativo, il resto è obbligatorio. Al clic si apre una mail già pronta da inviare.</span></div>
+</form>
+</sc-if>
+<sc-if value="{{sent}}" hint-placeholder-val="{{false}}">
+<div class="done" role="status"><h3>Grazie, {{firstName}}.</h3><p>Si è aperta la tua app di posta con la richiesta già compilata: <strong>inviala per completare</strong>. Ti risponderemo a {{form.email}} con un preventivo su misura.</p><p class="mailfb">La mail non si è aperta? Scrivici a <a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a>.</p><button class="btn" type="button" onClick="{{reset}}">Invia un'altra richiesta</button></div>
+</sc-if>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot-site" id="contatti">
+<div class="wrap">
+<div class="fgrid">
+<div>
+<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
+<p style="margin-top: 14px; max-width: 34ch;">Edizioni pubblica, Studio realizza, Agency promuove.</p>
+</div>
+<div><h4>Edizioni</h4><ul><li><a href="edizioni.html">La casa editrice</a></li><li><a href="edizioni.html#manoscritto">Manoscritti</a></li><li><a href="libri.html">Libri e autori</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="studio.html">Servizi editoriali</a></li><li><a href="studio.html#preventivo">Richiedi un preventivo</a></li></ul></div>
+<div><h4>Agency</h4><ul><li><a href="agency.html">Marketing editoriale</a></li><li><a href="agency.html#preventivo">Preventivo personalizzato</a></li></ul></div>
+<div><h4>Partner</h4><ul><li><a href="partner.html">Il programma</a></li><li><a href="partner.html#faq">Domande frequenti</a></li></ul></div>
+<div><h4>Contatti</h4><p><a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a><br>Via Gaetano Argentieri, 0/1<br>85059 Viggiano (PZ)</p><p style="margin-top: 12px;"><a href="https://www.instagram.com/germoglio_edizioni/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a></p></div>
+</div>
+<div class="wordmark" aria-hidden="true">Germoglio</div>
+<div class="legal">
+<span>© 2026 Orbit Media S.r.l.s. · Via Gaetano Argentieri, 0/1 · 85059 Viggiano (PZ) · P. IVA 02231910767 · PEC <a href="mailto:orbitmedia@pec.it">orbitmedia@pec.it</a> · SDI JKKZDGR</span>
+<span><a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#s10">Cookie Policy</a></span>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<noscript><p style="padding:24px;font-family:sans-serif">Per visualizzare il sito attiva JavaScript, oppure scrivici a <a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a>.</p></noscript>
+<script type="text/x-dc" data-dc-script>
+// ===== Navigazione interna (salti alle sezioni, anche tra pagine diverse) =====
+(function () {
+  if (typeof document === "undefined" || window.__germoglioNav) return;
+  window.__germoglioNav = true;
+  var KEY = "germoglio-scroll";
+  function offset() {
+    var h = document.querySelector("header.mast");
+    if (!h) return 0;
+    var p = getComputedStyle(h).position;
+    return p === "sticky" || p === "fixed" ? h.offsetHeight : 0;
+  }
+  function go(id, smooth) {
+    var el = document.getElementById(id);
+    if (!el) return false;
+    var y = el.getBoundingClientRect().top + window.pageYOffset - offset() - 12;
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: Math.max(0, y), behavior: smooth && !calm ? "smooth" : "auto" });
+    if (el.tabIndex < 0 && !/^(A|BUTTON|INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) el.setAttribute("tabindex", "-1");
+    try { el.focus({ preventScroll: true }); } catch (e) {}
+    return true;
+  }
+  function wait(id) {
+    var n = 0;
+    (function t() { if (go(id, false) || ++n > 50) return; setTimeout(t, 100); })();
+  }
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a || a.target === "_blank") return;
+    var href = a.getAttribute("href") || "";
+    if (href.charAt(0) === "#") {
+      if (href.length < 2) return;
+      e.preventDefault();
+      if (!go(href.slice(1), true)) wait(href.slice(1));
+      return;
+    }
+    var m = href.match(/^([\w-]+\.html)#([\w-]+)$/);
+    if (m) {
+      var here = decodeURIComponent((location.pathname.split("/").pop() || "index.html"));
+      if (here === m[1] && document.getElementById(m[2])) { e.preventDefault(); go(m[2], true); return; }
+      try { sessionStorage.setItem(KEY, m[2]); } catch (err) {}
+    }
+  }, true);
+  var target = null;
+  try { target = sessionStorage.getItem(KEY); sessionStorage.removeItem(KEY); } catch (err) {}
+  if (!target && location.hash.length > 1) target = decodeURIComponent(location.hash.slice(1));
+  if (target) wait(target);
+})();
+
+// ===== SERVIZI DI GERMOGLIO STUDIO (modificare qui testi e destinatari) =====
+// Nessun prezzo: tutti i servizi sono su preventivo finché non vengono definiti.
+var STUDIO_SERVICES = [
+  { id: "editing", name: "Editing", desc: "Lavoro sul manoscritto insieme all'autore: struttura, ritmo, personaggi, stile e coerenza, per portare il testo alla sua versione migliore prima dell'impaginazione.", aud: ["Case editrici", "Autori indipendenti", "Self-publisher"] },
+  { id: "cartaceo", name: "Impaginazione per libri cartacei", desc: "Composizione del testo, gabbia, stili e cura dei dettagli tipografici per un libro piacevole da leggere e pronto per la stampa.", aud: ["Case editrici", "Autori indipendenti"] },
+  { id: "ebook", name: "Impaginazione e conversione eBook", desc: "La versione digitale del tuo libro, nei formati richiesti dai principali store e leggibile sui diversi dispositivi.", aud: ["Case editrici", "Autori indipendenti"] },
+  { id: "copertina", name: "Progettazione di copertine", desc: "Fronte, retro e dorso progettati sul genere e sul pubblico del libro, nei formati richiesti per la stampa e gli store.", aud: ["Case editrici", "Autori indipendenti", "Self-publisher"] },
+  { id: "bozze", name: "Correzione di bozze", desc: "Controllo finale del testo prima della pubblicazione: refusi, ortografia, punteggiatura e uniformità delle scelte redazionali.", aud: ["Case editrici", "Autori indipendenti"] },
+  { id: "file", name: "Preparazione dei file per la stampa e la distribuzione", desc: "File di interno e copertina controllati e conformi alle specifiche di tipografie e piattaforme di distribuzione.", aud: ["Case editrici", "Autori indipendenti"] },
+  { id: "assistenza", name: "Assistenza tecnica alla pubblicazione indipendente", desc: "Ti affianchiamo nella pubblicazione sulle piattaforme di self-publishing: caricamento dei file, metadati e impostazioni.", aud: ["Autori indipendenti", "Self-publisher"] },
+  { id: "formazione", name: "Consulenza editoriale e formazione", desc: "Un confronto professionale sul tuo progetto: valutazione del manoscritto, scelte editoriali e strategie di pubblicazione, oltre a incontri di formazione per gestire in autonomia ogni fase.", aud: ["Aspiranti autori", "Self-publisher"] }
+];
+var FIELDS = ["profilo", "nome", "email", "progetto"];
+function blank() { return { profilo: "", nome: "", email: "", codice: "", progetto: "", hp: "", privacy: false, servizi: [] }; }
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { sent: false, tried: false, form: blank() }; }
+  setField(k, v) { var f = Object.assign({}, this.state.form); f[k] = v; this.setState({ form: f }); }
+  errors() {
+    var f = this.state.form;
+    return { profilo: !f.profilo, nome: !f.nome.trim(), email: !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim()),
+      progetto: f.progetto.trim().length < 10, servizi: f.servizi.length === 0, privacy: !f.privacy };
+  }
+  renderVals() {
+    var s = this.state, self = this;
+    var none = { profilo: false, nome: false, email: false, progetto: false, servizi: false, privacy: false };
+    var e = s.tried ? this.errors() : none;
+    var c = {}, on = {};
+    FIELDS.forEach(function (k) { c[k] = (k === "progetto" ? "f full" : "f") + (e[k] ? " bad" : ""); on[k] = function (ev) { self.setField(k, ev.target.value); }; });
+    on.codice = function (ev) { self.setField("codice", ev.target.value.toUpperCase()); };
+    c.servizi = "f full" + (e.servizi ? " bad" : "");
+    on.hp = function (ev) { self.setField("hp", ev.target.value); };
+    var toggle = function (id, force) {
+      var list = self.state.form.servizi.slice(), i = list.indexOf(id);
+      if (force) { if (i < 0) list.push(id); } else if (i >= 0) list.splice(i, 1); else list.push(id);
+      self.setField("servizi", list);
+    };
+    return {
+      services: STUDIO_SERVICES.map(function (x, i) { return { num: (i < 9 ? "0" : "") + (i + 1), name: x.name, desc: x.desc, aud: x.aud, ask: function () { toggle(x.id, true); } }; }),
+      checks: STUDIO_SERVICES.map(function (x) { var onn = s.form.servizi.indexOf(x.id) >= 0; return { name: x.name, on: onn, cls: onn ? "ck on" : "ck", toggle: function () { toggle(x.id); } }; }),
+      form: s.form, errs: e, c: c, on: on, sent: s.sent, notSent: !s.sent,
+      onPrivacy: function (ev) { self.setField("privacy", ev.target.checked); },
+      submit: function (ev) {
+        ev.preventDefault();
+        if (self.state.form.hp) { self.setState({ sent: true }); return; }
+        var er = self.errors();
+        if (Object.keys(er).some(function (k) { return er[k]; })) { self.setState({ tried: true }); return; }
+        var f = self.state.form;
+        var nomi = STUDIO_SERVICES.filter(function (x) { return f.servizi.indexOf(x.id) >= 0; }).map(function (x) { return "- " + x.name; });
+        var testo = ["Buongiorno,", "", "vorrei ricevere un preventivo da Germoglio Studio.", "",
+          "Nome e cognome: " + f.nome.trim(), "Email: " + f.email.trim(), "Chi sono: " + f.profilo,
+          "Codice Partner: " + (f.codice.trim() || "nessuno"), "", "Servizi che mi interessano:"].concat(nomi, ["", "Il mio progetto:", f.progetto.trim(), "", "Grazie."]).join("\r\n");
+        window.location.href = "mailto:info@germoglioedizioni.it?subject=" + encodeURIComponent("Richiesta di preventivo Germoglio Studio – " + f.nome.trim()) + "&body=" + encodeURIComponent(testo);
+        self.setState({ sent: true, tried: false });
+      },
+      reset: function () { self.setState({ sent: false, tried: false, form: blank() }); },
+      firstName: (s.form.nome.trim().split(" ")[0] || "")
+    };
+  }
+}
+</script>
+</body>
+</html>
