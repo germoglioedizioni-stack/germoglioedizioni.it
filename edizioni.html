@@ -9,9 +9,9 @@
 <meta property="og:title" content="Pubblichiamo le storie in cui crediamo. Senza costi per l’autore. — Germoglio Edizioni">
 <meta property="og:description" content="Proponi il tuo manoscritto: se crediamo nel tuo progetto, lo pubblichiamo in cartaceo ed eBook senza chiederti alcun contributo.">
 <meta property="og:locale" content="it_IT">
-<link rel="canonical" href="https://germoglioedizioni.it/edizioni.html">
-<link rel="icon" type="image/svg+xml" href="assets/img/pittogramma-verde.svg">
-<link rel="stylesheet" href="assets/fonts.css">
+<link rel="canonical" href="https://germoglioedizioni.it/edizioni">
+<link rel="icon" type="image/svg+xml" href="/assets/img/pittogramma-verde.svg">
+<link rel="stylesheet" href="/assets/fonts.css">
 <style>
 :root{--paper:#F4EFE4;--paper-hi:#FBF8F1;--sage:#CBD5C0;--sage-lo:#E3E8DA;--ink:#1F2620;--ink-2:#5B6458;--rule:#D6CFBF;--green:#367039;--green-logo:#428248;--blue:#A45F48;--sans:'Bricolage Grotesque',system-ui,sans-serif;--studio:'Cormorant Garamond',Garamond,serif;--ease:cubic-bezier(.16,1,.3,1)}
 body{margin:0;background:#F4EFE4;color:#1F2620;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
@@ -534,7 +534,7 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 @media (max-width:900px){.ctr{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.steps5,.fotos{grid-template-columns:minmax(0,1fr)}}
 </style>
-<script src="assets/germoglio.js" defer></script>
+<script src="/assets/germoglio.js" defer></script>
 </head>
 <body>
 <x-dc></x-dc>
@@ -543,15 +543,15 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 
 <header class="mast">
 <div class="wrap">
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-verde.svg" alt=""><b>GERMOGLIO</b><span>EDIZIONI</span></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/pittogramma-verde.svg" alt=""><b>GERMOGLIO</b><span>EDIZIONI</span></a>
 <nav class="nav" aria-label="Principale">
-<a class="hide-m" href="index.html">Home</a>
-<a class="ed" href="edizioni.html" aria-current="page">Edizioni</a>
-<a class="st" href="studio.html"><i>Studio</i></a>
-<a class="ag" href="agency.html"><i>Agency</i></a>
-<a href="libri.html">Libri e autori</a>
-<a href="partner.html">Partner</a>
-<a href="index.html#contatti">Contatti</a>
+<a class="hide-m" href="/">Home</a>
+<a class="ed" href="/edizioni" aria-current="page">Edizioni</a>
+<a class="st" href="/studio"><i>Studio</i></a>
+<a class="ag" href="/agency"><i>Agency</i></a>
+<a href="/libri">Libri e autori</a>
+<a href="/partner">Partner</a>
+<a href="/#contatti">Contatti</a>
 </nav>
 </div>
 </header>
@@ -566,7 +566,7 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 <p class="lede2">Correzione di bozze, impaginazione, copertina, ISBN e distribuzione in cartaceo ed eBook sono a carico nostro.</p>
 <div class="acts">
 <a class="btn green" href="#manoscritto">Proponi il tuo manoscritto <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
-<a class="btn ghost" href="libri.html">Scopri i nostri libri</a>
+<a class="btn ghost" href="/libri">Scopri i nostri libri</a>
 </div>
 </div>
 </div>
@@ -590,7 +590,7 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 <sc-for list="{{contratto}}" as="c" hint-placeholder-count="3">
 <article class="ctr-c {{c.cls}}"><h3>{{c.titolo}}</h3><p class="ctr-d">{{c.desc}}</p>
 <ul><sc-for list="{{c.voci}}" as="v" hint-placeholder-count="4"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>{{v}}</span></li></sc-for></ul>
-<sc-if value="{{c.hasLinks}}" hint-placeholder-val="{{false}}"><div class="ctr-links"><a href="studio.html">Germoglio Studio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="agency.html">Germoglio Agency <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></sc-if>
+<sc-if value="{{c.hasLinks}}" hint-placeholder-val="{{false}}"><div class="ctr-links"><a href="/studio">Germoglio Studio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a href="/agency">Germoglio Agency <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></sc-if>
 </article>
 </sc-for>
 </div>
@@ -619,7 +619,7 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 <section id="manoscritto" aria-labelledby="ms-h">
 <div class="wrap">
 <div class="ms cand">
-<img class="bg" src="assets/img/pittogramma-chiaro.svg" alt="">
+<img class="bg" src="/assets/img/pittogramma-chiaro.svg" alt="">
 <div class="c-main">
 <p class="eyebrow">Proponi il tuo manoscritto</p>
 <h2 id="ms-h" class="h2">La prossima storia potrebbe essere la tua.</h2>
@@ -668,19 +668,19 @@ section.block{padding:clamp(96px,11vw,160px) 0}
 <div class="wrap">
 <div class="fgrid">
 <div>
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
 <p style="margin-top: 14px; max-width: 34ch;">Edizioni pubblica, Studio realizza, Agency promuove.</p>
 </div>
-<div><h4>Edizioni</h4><ul><li><a href="edizioni.html">La casa editrice</a></li><li><a href="edizioni.html#manoscritto">Manoscritti</a></li><li><a href="libri.html">Libri e autori</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="studio.html">Servizi editoriali</a></li><li><a href="studio.html#preventivo">Richiedi un preventivo</a></li></ul></div>
-<div><h4>Agency</h4><ul><li><a href="agency.html">Marketing editoriale</a></li><li><a href="agency.html#preventivo">Preventivo personalizzato</a></li></ul></div>
-<div><h4>Partner</h4><ul><li><a href="partner.html">Il programma</a></li><li><a href="partner.html#faq">Domande frequenti</a></li></ul></div>
+<div><h4>Edizioni</h4><ul><li><a href="/edizioni">La casa editrice</a></li><li><a href="/edizioni#manoscritto">Manoscritti</a></li><li><a href="/libri">Libri e autori</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/studio">Servizi editoriali</a></li><li><a href="/studio#preventivo">Richiedi un preventivo</a></li></ul></div>
+<div><h4>Agency</h4><ul><li><a href="/agency">Marketing editoriale</a></li><li><a href="/agency#preventivo">Preventivo personalizzato</a></li></ul></div>
+<div><h4>Partner</h4><ul><li><a href="/partner">Il programma</a></li><li><a href="/partner#faq">Domande frequenti</a></li></ul></div>
 <div><h4>Contatti</h4><p><a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a><br>Via Gaetano Argentieri, 0/1<br>85059 Viggiano (PZ)</p><p style="margin-top: 12px;"><a href="https://www.instagram.com/germoglio_edizioni/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a></p></div>
 </div>
 <div class="wordmark" aria-hidden="true">Germoglio</div>
 <div class="legal">
 <span>© 2026 Orbit Media S.r.l.s. · Via Gaetano Argentieri, 0/1 · 85059 Viggiano (PZ) · P. IVA 02231910767 · PEC <a href="mailto:orbitmedia@pec.it">orbitmedia@pec.it</a> · SDI JKKZDGR</span>
-<span><a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#s10">Cookie Policy</a></span>
+<span><a href="/privacy">Privacy Policy</a> · <a href="/privacy#s10">Cookie Policy</a></span>
 </div>
 </div>
 </footer>
@@ -725,9 +725,9 @@ section.block{padding:clamp(96px,11vw,160px) 0}
       if (!go(href.slice(1), true)) wait(href.slice(1));
       return;
     }
-    var m = href.match(/^([\w-]+\.html)#([\w-]+)$/);
+    var m = href.match(/^(\/[\w-]*)#([\w-]+)$/);
     if (m) {
-      var here = decodeURIComponent((location.pathname.split("/").pop() || "index.html"));
+      var here = decodeURIComponent(location.pathname).replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
       if (here === m[1] && document.getElementById(m[2])) { e.preventDefault(); go(m[2], true); return; }
       try { sessionStorage.setItem(KEY, m[2]); } catch (err) {}
     }
@@ -763,15 +763,15 @@ var PASSI = [
 
 // Fotografie di esperienze reali di Germoglio. Per sostituire una foto o una didascalia basta cambiare questi dati.
 var FOTO_PERCORSO = [
-  { file: "incontro-autore-filiberto.jpg", src: "assets/img/incontro-autore-filiberto.jpg", pos: "50% 45%",
+  { file: "incontro-autore-filiberto.jpg", src: "/assets/img/incontro-autore-filiberto.jpg", pos: "50% 45%",
     alt: "Giuseppe Sassano e l’autore Filiberto Scarpelli seduti al tavolo di un locale all’aperto",
     etichetta: "Dal mondo Germoglio",
     didascalia: "«Ogni percorso editoriale comincia da un incontro. Giuseppe Sassano insieme a Filiberto, autore con cui Germoglio collabora.»" },
-  { file: "versi-di-bambini-lettori.jpg", src: "assets/img/versi-di-bambini-lettori.jpg", pos: "40% 55%",
+  { file: "versi-di-bambini-lettori.jpg", src: "/assets/img/versi-di-bambini-lettori.jpg", pos: "40% 55%",
     alt: "Una lettrice tiene tra le mani il libro Versi di Bambini durante una presentazione",
     etichetta: "Dal mondo Germoglio",
     didascalia: "«Dalle parole alle pagine. Versi di Bambini, uno dei progetti editoriali realizzati da Germoglio.»" },
-  { file: "germoglio-evento-comunita.jpg", src: "assets/img/germoglio-evento-comunita.jpg", pos: "50% 35%",
+  { file: "germoglio-evento-comunita.jpg", src: "/assets/img/germoglio-evento-comunita.jpg", pos: "50% 35%",
     alt: "Giuseppe Sassano abbraccia un ospite sul palco durante un evento pubblico di Germoglio",
     etichetta: "Dal mondo Germoglio",
     didascalia: "«Il momento più bello di una storia è quando diventa occasione di incontro.»" }

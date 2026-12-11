@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Germoglio Studio — Diamo forma al tuo libro</title>
 <meta name="description" content="Germoglio Studio: editing, correzione di bozze, impaginazione, copertine, eBook, consulenza editoriale e formazione.">
-<link rel="canonical" href="https://germoglioedizioni.it/studio.html">
-<link rel="icon" type="image/svg+xml" href="assets/img/pittogramma-verde.svg">
-<link rel="stylesheet" href="assets/fonts.css">
+<link rel="canonical" href="https://germoglioedizioni.it/studio">
+<link rel="icon" type="image/svg+xml" href="/assets/img/pittogramma-verde.svg">
+<link rel="stylesheet" href="/assets/fonts.css">
 <style>
 :root{--paper:#F4EFE4;--paper-hi:#FBF8F1;--sage:#CBD5C0;--sage-lo:#E3E8DA;--blue-lo:#F2E4DD;--ink:#1F2620;--ink-2:#5B6458;--rule:#D6CFBF;--green:#367039;--blue:#A45F48;--plum:#344d6c;--studio:'Cormorant Garamond',Garamond,serif;--ease:cubic-bezier(.16,1,.3,1)}
 body{margin:0;background:#F4EFE4;color:#1F2620;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
@@ -157,7 +157,7 @@ form,.checks{grid-template-columns:1fr}
 .nav a.ag[aria-current="page"]{background:#344d6c;color:#F4EFE4}
 .done .mailfb{font-size:14px;opacity:.8}
 </style>
-<script src="assets/germoglio.js" defer></script>
+<script src="/assets/germoglio.js" defer></script>
 </head>
 <body>
 <x-dc></x-dc>
@@ -166,14 +166,14 @@ form,.checks{grid-template-columns:1fr}
 
 <header class="mast">
 <div class="wrap">
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/studio-pittogramma.png" alt=""><span class="wm"><b>GERMOGLIO</b><i class="script">Studio</i></span></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/studio-pittogramma.png" alt=""><span class="wm"><b>GERMOGLIO</b><i class="script">Studio</i></span></a>
 <nav class="nav" aria-label="Principale">
-<a class="hide-m" href="index.html">Home</a>
-<a class="ed" href="edizioni.html">Edizioni</a>
-<a class="st" href="studio.html" aria-current="page"><i>Studio</i></a>
-<a class="ag" href="agency.html"><i>Agency</i></a>
-<a href="libri.html">Libri e autori</a>
-<a href="partner.html">Partner</a>
+<a class="hide-m" href="/">Home</a>
+<a class="ed" href="/edizioni">Edizioni</a>
+<a class="st" href="/studio" aria-current="page"><i>Studio</i></a>
+<a class="ag" href="/agency"><i>Agency</i></a>
+<a href="/libri">Libri e autori</a>
+<a href="/partner">Partner</a>
 <a href="#preventivo">Contatti</a>
 </nav>
 </div>
@@ -193,7 +193,7 @@ form,.checks{grid-template-columns:1fr}
 </div>
 </div>
 <aside class="own" aria-label="Il tuo libro resta tuo">
-<img src="assets/img/studio-pittogramma-chiaro.png" alt="">
+<img src="/assets/img/studio-pittogramma-chiaro.png" alt="">
 <strong>Il libro resta tuo.</strong>
 <p>Germoglio Studio non pubblica i libri con il marchio Germoglio Edizioni: realizziamo il tuo progetto, che mantiene il tuo marchio o la tua identità editoriale.</p>
 </aside>
@@ -248,9 +248,9 @@ form,.checks{grid-template-columns:1fr}
 <h2 id="clear-h" class="h2">Un ecosistema, tre strade</h2>
 <p class="sub">Studio realizza il libro, ma non lo pubblica con il marchio Edizioni. Nessun servizio di Studio o Agency è necessario per essere pubblicati da Germoglio Edizioni.</p>
 <div class="clear">
-<div class="div ed"><b>Edizioni</b><h3>Pubblica</h3><p>Seleziona i manoscritti in cui crede e li pubblica con il marchio Germoglio Edizioni, investendo davvero in ogni libro.</p><a href="edizioni.html">Scopri Germoglio Edizioni</a></div>
+<div class="div ed"><b>Edizioni</b><h3>Pubblica</h3><p>Seleziona i manoscritti in cui crede e li pubblica con il marchio Germoglio Edizioni, investendo davvero in ogni libro.</p><a href="/edizioni">Scopri Germoglio Edizioni</a></div>
 <div class="div st"><b>Studio</b><h3>Realizza</h3><p>Servizi editoriali e formazione per chi pubblica con il proprio marchio o in autonomia.</p><a href="#servizi">Sei qui</a></div>
-<div class="div ag"><b>Agency</b><h3>Promuove</h3><p>Comunicazione e marketing editoriale per far crescere gli autori e i loro libri.</p><a href="agency.html">Scopri Germoglio Agency</a></div>
+<div class="div ag"><b>Agency</b><h3>Promuove</h3><p>Comunicazione e marketing editoriale per far crescere gli autori e i loro libri.</p><a href="/agency">Scopri Germoglio Agency</a></div>
 </div>
 </div>
 </section>
@@ -283,7 +283,7 @@ form,.checks{grid-template-columns:1fr}
 <sc-if value="{{errs.servizi}}" hint-placeholder-val="{{false}}"><span class="err">Scegli almeno un servizio.</span></sc-if></fieldset>
 <div class="{{c.progetto}}"><label for="s-prog">Il tuo progetto</label><textarea id="s-prog" value="{{form.progetto}}" onChange="{{on.progetto}}" placeholder="Genere, numero di pagine, formato, tempi, eventuale marchio editoriale…"></textarea><sc-if value="{{errs.progetto}}" hint-placeholder-val="{{false}}"><span class="err">Aggiungi qualche riga sul progetto.</span></sc-if></div>
 <div class="hp" aria-hidden="true"><label for="s-hp">Lascia vuoto questo campo</label><input id="s-hp" type="text" tabindex="-1" autocomplete="off" value="{{form.hp}}" onChange="{{on.hp}}"></div>
-<div class="priv"><input id="s-priv" type="checkbox" checked="{{form.privacy}}" onChange="{{onPrivacy}}"><label for="s-priv">Ho letto l’<a href="privacy.html" target="_blank">informativa privacy</a> sul trattamento dei miei dati per ricevere il preventivo.</label></div>
+<div class="priv"><input id="s-priv" type="checkbox" checked="{{form.privacy}}" onChange="{{onPrivacy}}"><label for="s-priv">Ho letto l’<a href="/privacy" target="_blank">informativa privacy</a> sul trattamento dei miei dati per ricevere il preventivo.</label></div>
 <sc-if value="{{errs.privacy}}" hint-placeholder-val="{{false}}"><span class="err" style="grid-column: 1 / -1; margin-top: -10px;">Conferma di aver letto l’informativa privacy.</span></sc-if>
 <div class="submit"><button class="btn blue" type="submit">Richiedi il preventivo</button><span class="hint">Il codice Partner è facoltativo, il resto è obbligatorio. Al clic si apre una mail già pronta da inviare.</span></div>
 </form>
@@ -300,19 +300,19 @@ form,.checks{grid-template-columns:1fr}
 <div class="wrap">
 <div class="fgrid">
 <div>
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
 <p style="margin-top: 14px; max-width: 34ch;">Edizioni pubblica, Studio realizza, Agency promuove.</p>
 </div>
-<div><h4>Edizioni</h4><ul><li><a href="edizioni.html">La casa editrice</a></li><li><a href="edizioni.html#manoscritto">Manoscritti</a></li><li><a href="libri.html">Libri e autori</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="studio.html">Servizi editoriali</a></li><li><a href="studio.html#preventivo">Richiedi un preventivo</a></li></ul></div>
-<div><h4>Agency</h4><ul><li><a href="agency.html">Marketing editoriale</a></li><li><a href="agency.html#preventivo">Preventivo personalizzato</a></li></ul></div>
-<div><h4>Partner</h4><ul><li><a href="partner.html">Il programma</a></li><li><a href="partner.html#faq">Domande frequenti</a></li></ul></div>
+<div><h4>Edizioni</h4><ul><li><a href="/edizioni">La casa editrice</a></li><li><a href="/edizioni#manoscritto">Manoscritti</a></li><li><a href="/libri">Libri e autori</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/studio">Servizi editoriali</a></li><li><a href="/studio#preventivo">Richiedi un preventivo</a></li></ul></div>
+<div><h4>Agency</h4><ul><li><a href="/agency">Marketing editoriale</a></li><li><a href="/agency#preventivo">Preventivo personalizzato</a></li></ul></div>
+<div><h4>Partner</h4><ul><li><a href="/partner">Il programma</a></li><li><a href="/partner#faq">Domande frequenti</a></li></ul></div>
 <div><h4>Contatti</h4><p><a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a><br>Via Gaetano Argentieri, 0/1<br>85059 Viggiano (PZ)</p><p style="margin-top: 12px;"><a href="https://www.instagram.com/germoglio_edizioni/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a></p></div>
 </div>
 <div class="wordmark" aria-hidden="true">Germoglio</div>
 <div class="legal">
 <span>© 2026 Orbit Media S.r.l.s. · Via Gaetano Argentieri, 0/1 · 85059 Viggiano (PZ) · P. IVA 02231910767 · PEC <a href="mailto:orbitmedia@pec.it">orbitmedia@pec.it</a> · SDI JKKZDGR</span>
-<span><a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#s10">Cookie Policy</a></span>
+<span><a href="/privacy">Privacy Policy</a> · <a href="/privacy#s10">Cookie Policy</a></span>
 </div>
 </div>
 </footer>
@@ -357,9 +357,9 @@ form,.checks{grid-template-columns:1fr}
       if (!go(href.slice(1), true)) wait(href.slice(1));
       return;
     }
-    var m = href.match(/^([\w-]+\.html)#([\w-]+)$/);
+    var m = href.match(/^(\/[\w-]*)#([\w-]+)$/);
     if (m) {
-      var here = decodeURIComponent((location.pathname.split("/").pop() || "index.html"));
+      var here = decodeURIComponent(location.pathname).replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
       if (here === m[1] && document.getElementById(m[2])) { e.preventDefault(); go(m[2], true); return; }
       try { sessionStorage.setItem(KEY, m[2]); } catch (err) {}
     }

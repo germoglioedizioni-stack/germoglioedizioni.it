@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Germoglio Agency — Facciamo crescere gli autori</title>
 <meta name="description" content="Germoglio Agency: presentazioni, social, sito web, book trailer, newsletter e podcast per far conoscere il tuo libro.">
-<link rel="canonical" href="https://germoglioedizioni.it/agency.html">
-<link rel="icon" type="image/svg+xml" href="assets/img/pittogramma-verde.svg">
-<link rel="stylesheet" href="assets/fonts.css">
+<link rel="canonical" href="https://germoglioedizioni.it/agency">
+<link rel="icon" type="image/svg+xml" href="/assets/img/pittogramma-verde.svg">
+<link rel="stylesheet" href="/assets/fonts.css">
 <style>
 :root{--paper:#F4EFE4;--paper-hi:#FBF8F1;--sage:#CBD5C0;--sage-lo:#E3E8DA;--blue-lo:#DFE4E8;--ink:#1F2620;--ink-2:#5B6458;--rule:#D6CFBF;--green:#367039;--blue:#344d6c;--sans:'Bricolage Grotesque',system-ui,sans-serif;--studio:'Cormorant Garamond',Garamond,serif;--ease:cubic-bezier(.16,1,.3,1)}
 body{margin:0;background:#F4EFE4;color:#1F2620;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
@@ -278,7 +278,7 @@ form{grid-template-columns:1fr}
 .nav a.ag[aria-current="page"]{background:#344d6c;color:#F4EFE4}
 .done .mailfb{font-size:14px;opacity:.8}
 </style>
-<script src="assets/germoglio.js" defer></script>
+<script src="/assets/germoglio.js" defer></script>
 </head>
 <body>
 <x-dc></x-dc>
@@ -287,15 +287,15 @@ form{grid-template-columns:1fr}
 
 <header class="mast">
 <div class="wrap">
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-blu.svg" alt=""><span class="wm"><b>GERMOGLIO</b><i>AGENCY</i></span></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/pittogramma-blu.svg" alt=""><span class="wm"><b>GERMOGLIO</b><i>AGENCY</i></span></a>
 <nav class="nav" aria-label="Principale">
-<a class="hide-m" href="index.html">Home</a>
-<a class="ed" href="edizioni.html">Edizioni</a>
-<a class="st" href="studio.html"><i>Studio</i></a>
-<a class="ag" href="agency.html" aria-current="page"><i>Agency</i></a>
-<a href="libri.html">Libri e autori</a>
-<a href="partner.html">Partner</a>
-<a href="index.html#contatti">Contatti</a>
+<a class="hide-m" href="/">Home</a>
+<a class="ed" href="/edizioni">Edizioni</a>
+<a class="st" href="/studio"><i>Studio</i></a>
+<a class="ag" href="/agency" aria-current="page"><i>Agency</i></a>
+<a href="/libri">Libri e autori</a>
+<a href="/partner">Partner</a>
+<a href="/#contatti">Contatti</a>
 </nav>
 </div>
 </header>
@@ -310,7 +310,7 @@ form{grid-template-columns:1fr}
 <div style="display: flex; gap: 12px; flex-wrap: wrap;"><a class="btn blue" href="#servizi">Scopri i servizi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a><a class="btn ghost" href="#preventivo">Chiedici un consiglio</a></div>
 </div>
 <aside class="chan" aria-label="Dove continua a vivere una storia">
-<img src="assets/img/pittogramma-chiaro.svg" alt="">
+<img src="/assets/img/pittogramma-chiaro.svg" alt="">
 <q>Una storia può continuare a vivere attraverso…</q>
 <ul>
 <li>incontri</li>
@@ -336,7 +336,7 @@ form{grid-template-columns:1fr}
 </div>
 <div class="vguide">
 <div class="vframe" role="img" aria-label="Segnaposto del video di presentazione dei servizi">
-<img src="assets/img/agency-presentazione-germoglio-tv.jpg" alt="">
+<img src="/assets/img/agency-presentazione-germoglio-tv.jpg" alt="">
 <span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
 <span class="vtag">[Video in arrivo · circa 2 minuti]</span>
 </div>
@@ -367,7 +367,7 @@ form{grid-template-columns:1fr}
 <div class="detail" id="scheda">
 <article class="main" key="{{cur.id}}">
 <sc-if value="{{cur.hasPhoto}}" hint-placeholder-val="{{true}}"><div class="photo"><img src="{{cur.photo}}" alt="{{cur.alt}}" style="object-position: {{cur.pos}};"></div></sc-if>
-<sc-if value="{{cur.noPhoto}}" hint-placeholder-val="{{false}}"><div class="photo nophoto" aria-hidden="true"><img class="mk" src="assets/img/pittogramma-blu.svg" alt=""><span>[Foto in arrivo]</span></div></sc-if>
+<sc-if value="{{cur.noPhoto}}" hint-placeholder-val="{{false}}"><div class="photo nophoto" aria-hidden="true"><img class="mk" src="/assets/img/pittogramma-blu.svg" alt=""><span>[Foto in arrivo]</span></div></sc-if>
 <h3>{{cur.name}}</h3>
 <p class="desc">{{cur.desc}}</p>
 <dl class="pc-meta meta2"><dt>A cosa serve</dt><dd>{{cur.purpose}}</dd><dt>Per chi è</dt><dd>{{cur.target}}</dd></dl>
@@ -446,7 +446,7 @@ form{grid-template-columns:1fr}
 </div>
 <div class="priv">
 <input id="f-priv" type="checkbox" checked="{{form.privacy}}" onChange="{{onPrivacy}}">
-<label for="f-priv">Ho letto l’<a href="privacy.html" target="_blank">informativa privacy</a> sul trattamento dei miei dati per gestire questa richiesta.</label>
+<label for="f-priv">Ho letto l’<a href="/privacy" target="_blank">informativa privacy</a> sul trattamento dei miei dati per gestire questa richiesta.</label>
 </div>
 <sc-if value="{{errs.privacy}}" hint-placeholder-val="{{false}}"><span class="err" style="grid-column: 1 / -1; margin-top: -10px;">Conferma di aver letto l’informativa privacy.</span></sc-if>
 <div class="submit">
@@ -483,19 +483,19 @@ form{grid-template-columns:1fr}
 <div class="wrap">
 <div class="fgrid">
 <div>
-<a class="brand" href="index.html" aria-label="Germoglio, homepage"><img src="assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
+<a class="brand" href="/" aria-label="Germoglio, homepage"><img src="/assets/img/pittogramma-chiaro.svg" alt=""><b>GERMOGLIO</b></a>
 <p style="margin-top: 14px; max-width: 34ch;">Edizioni pubblica, Studio realizza, Agency promuove.</p>
 </div>
-<div><h4>Edizioni</h4><ul><li><a href="edizioni.html">La casa editrice</a></li><li><a href="edizioni.html#manoscritto">Manoscritti</a></li><li><a href="libri.html">Libri e autori</a></li></ul></div>
-<div><h4>Studio</h4><ul><li><a href="studio.html">Servizi editoriali</a></li><li><a href="studio.html#preventivo">Richiedi un preventivo</a></li></ul></div>
-<div><h4>Agency</h4><ul><li><a href="agency.html">Marketing editoriale</a></li><li><a href="agency.html#preventivo">Preventivo personalizzato</a></li></ul></div>
-<div><h4>Partner</h4><ul><li><a href="partner.html">Il programma</a></li><li><a href="partner.html#faq">Domande frequenti</a></li></ul></div>
+<div><h4>Edizioni</h4><ul><li><a href="/edizioni">La casa editrice</a></li><li><a href="/edizioni#manoscritto">Manoscritti</a></li><li><a href="/libri">Libri e autori</a></li></ul></div>
+<div><h4>Studio</h4><ul><li><a href="/studio">Servizi editoriali</a></li><li><a href="/studio#preventivo">Richiedi un preventivo</a></li></ul></div>
+<div><h4>Agency</h4><ul><li><a href="/agency">Marketing editoriale</a></li><li><a href="/agency#preventivo">Preventivo personalizzato</a></li></ul></div>
+<div><h4>Partner</h4><ul><li><a href="/partner">Il programma</a></li><li><a href="/partner#faq">Domande frequenti</a></li></ul></div>
 <div><h4>Contatti</h4><p><a href="mailto:info@germoglioedizioni.it">info@germoglioedizioni.it</a><br>Via Gaetano Argentieri, 0/1<br>85059 Viggiano (PZ)</p><p style="margin-top: 12px;"><a href="https://www.instagram.com/germoglio_edizioni/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>Instagram</a></p></div>
 </div>
 <div class="wordmark" aria-hidden="true">Germoglio</div>
 <div class="legal">
 <span>© 2026 Orbit Media S.r.l.s. · Via Gaetano Argentieri, 0/1 · 85059 Viggiano (PZ) · P. IVA 02231910767 · PEC <a href="mailto:orbitmedia@pec.it">orbitmedia@pec.it</a> · SDI JKKZDGR</span>
-<span><a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#s10">Cookie Policy</a></span>
+<span><a href="/privacy">Privacy Policy</a> · <a href="/privacy#s10">Cookie Policy</a></span>
 </div>
 </div>
 </footer>
@@ -540,9 +540,9 @@ form{grid-template-columns:1fr}
       if (!go(href.slice(1), true)) wait(href.slice(1));
       return;
     }
-    var m = href.match(/^([\w-]+\.html)#([\w-]+)$/);
+    var m = href.match(/^(\/[\w-]*)#([\w-]+)$/);
     if (m) {
-      var here = decodeURIComponent((location.pathname.split("/").pop() || "index.html"));
+      var here = decodeURIComponent(location.pathname).replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
       if (here === m[1] && document.getElementById(m[2])) { e.preventDefault(); go(m[2], true); return; }
       try { sessionStorage.setItem(KEY, m[2]); } catch (err) {}
     }
@@ -588,32 +588,32 @@ function mailAcquisto(servizio, prezzo) {
   return "mailto:" + EMAIL_ACQUISTI + "?subject=" + encodeURIComponent(fill(MAIL_OGGETTO)) + "&body=" + encodeURIComponent(fill(MAIL_TESTO).replace(/\n/g, "\r\n"));
 }
 var SERVICES = [
-  { id: "presenta", name: "Presenta il tuo libro alla Germoglio TV", price: 499, photo: "assets/img/agency-presentazione-germoglio-tv.jpg", pos: "50% 55%", alt: "La presentazione del libro Versi di bambini davanti al pubblico",
+  { id: "presenta", name: "Presenta il tuo libro alla Germoglio TV", price: 499, photo: "/assets/img/agency-presentazione-germoglio-tv.jpg", pos: "50% 55%", alt: "La presentazione del libro Versi di bambini davanti al pubblico",
     desc: "Presenti il tuo libro alla Germoglio TV, a Roma: un'occasione per raccontare la tua storia e farla arrivare a nuovi lettori.",
     benefits: ["Un momento curato per raccontare te e il tuo libro.", "Un contenuto che puoi condividere e far vivere anche dopo."],
     includes: ["Organizzazione della presentazione", "Moderazione dell'incontro", "Locandina promozionale"],
     notes: ["La presentazione si svolge a Roma. Trasferte e altri costi non specificati non sono inclusi: li chiariamo insieme prima della conferma."] },
-  { id: "social", name: "Raccontati sui social", price: 299, photo: "assets/img/agency-social.jpg", pos: "50% 12%", alt: "Mimmo Giardiniere con il suo libro Pensieri nel caffè",
+  { id: "social", name: "Raccontati sui social", price: 299, photo: "/assets/img/agency-social.jpg", pos: "50% 12%", alt: "Mimmo Giardiniere con il suo libro Pensieri nel caffè",
     desc: "Per un mese raccontiamo te e il tuo libro sui social, con un contenuto al giorno.",
     benefits: ["Una presenza costante, ogni giorno per un mese.", "Contenuti costruiti attorno a te e ai temi del tuo libro."],
     includes: ["Progettazione dei contenuti", "30 contenuti, uno al giorno"],
     notes: [] },
-  { id: "sito", name: "Il tuo sito web", price: 199, photo: "assets/img/agency-sito-web.jpg", pos: "50% 55%", alt: "Una scrivania con libri, un portatile e un e-reader",
+  { id: "sito", name: "Il tuo sito web", price: 199, photo: "/assets/img/agency-sito-web.jpg", pos: "50% 55%", alt: "Una scrivania con libri, un portatile e un e-reader",
     desc: "Creiamo la tua landing page: una pagina web dedicata a te come autore e al tuo libro.",
     benefits: ["Un indirizzo tuo dove i lettori trovano te e il tuo libro.", "Un punto di riferimento da condividere ovunque."],
     includes: ["Landing page dell'autore e del libro"],
     notes: [] },
-  { id: "trailer", name: "Book trailer personalizzato", price: 299, photo: "assets/img/agency-book-trailer.jpg", pos: "45% 30%", alt: "Un'autrice racconta il suo libro davanti alla telecamera",
+  { id: "trailer", name: "Book trailer personalizzato", price: 299, photo: "/assets/img/agency-book-trailer.jpg", pos: "45% 30%", alt: "Un'autrice racconta il suo libro davanti alla telecamera",
     desc: "Un video in cui racconti il tuo libro: il video di presentazione da usare su YouTube e sui social.",
     benefits: ["Il tuo libro raccontato da te, in pochi minuti.", "Un video pronto per YouTube e per i social."],
     includes: ["Book trailer personalizzato"],
     notes: [] },
-  { id: "newsletter", name: "La tua newsletter", price: 499, photo: "assets/img/agency-podcast.jpg", pos: "50% 45%", alt: "Il pubblico applaude durante una presentazione",
+  { id: "newsletter", name: "La tua newsletter", price: 499, photo: "/assets/img/agency-podcast.jpg", pos: "50% 45%", alt: "Il pubblico applaude durante una presentazione",
     desc: "Creiamo il tuo spazio editoriale, per costruire una relazione diretta con i lettori.",
     benefits: ["Un canale diretto con chi ti legge, senza intermediari.", "Dopo la formazione, gestisci la newsletter in autonomia."],
     includes: ["Configurazione iniziale della piattaforma", "Personalizzazione della pagina", "Definizione della struttura editoriale", "Formazione iniziale per la gestione autonoma"],
     notes: ["La produzione continuativa delle newsletter non è inclusa."] },
-  { id: "voce", name: "Il tuo podcast", price: 699, photo: "assets/img/agency-newsletter.jpg", pos: "40% 30%", alt: "Un ragazzo legge al microfono sul palco durante un evento",
+  { id: "voce", name: "Il tuo podcast", price: 699, photo: "/assets/img/agency-newsletter.jpg", pos: "40% 30%", alt: "Un ragazzo legge al microfono sul palco durante un evento",
     desc: "Progettiamo un podcast che valorizzi la voce dell'autore e i temi del suo progetto editoriale.",
     benefits: ["La tua voce, al servizio dei temi del tuo libro.", "Un formato che i lettori possono seguire nel tempo."],
     includes: ["Progettazione del podcast", "Produzione di 8 episodi"],
